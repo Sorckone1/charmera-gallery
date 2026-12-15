@@ -1,1 +1,23 @@
-[]
+[
+  {
+    "filename" : "PICT0000.jpg",
+    "hash" : "PICT0000.jpg:54665",
+    "timestamp" : "2026-12-15T05:23:04Z",
+    "type" : "photo",
+    "url" : "media\/PICT0000.jpg"
+  },
+  {
+    "filename" : "PICT0001.jpg",
+    "hash" : "PICT0001.jpg:105551",
+    "timestamp" : "2026-12-15T05:23:04Z",
+    "type" : "photo",
+    "url" : "media\/PICT0001.jpg"
+  },
+  {
+    "filename" : "PICT0002.jpg",
+    "hash" : "PICT0002.jpg:121015",
+    "timestamp" : "2026-12-15T05:23:04Z",
+    "type" : "photo",
+    "url" : "media\/PICT0002.jpg"
+  }
+]
